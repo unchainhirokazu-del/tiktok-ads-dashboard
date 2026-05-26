@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(99,102,241,0.06), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(236,72,153,0.05), transparent 60%),
+      #0a0b0f;
+    color: #e6e8ee;
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply rounded-xl border border-gray-800 bg-[#13151f]/95 shadow-lg shadow-black/40 backdrop-blur;
+  }
+  .num {
+    font-feature-settings: "tnum" 1, "lnum" 1;
+    @apply font-mono tabular-nums;
+  }
+}
